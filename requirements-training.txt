@@ -1,0 +1,12 @@
+kagglehub
+pandas==2.2.3
+numpy==2.3.5
+matplotlib
+seaborn
+scikit-learn==1.8.0
+imbalanced-learn==0.14.1
+xgboost==3.1.3
+statsmodels
+scikit-posthocs
+scipy
+joblib==1.5.3
